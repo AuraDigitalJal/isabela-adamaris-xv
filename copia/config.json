@@ -1,0 +1,296 @@
+{
+  "designCollection": "all",
+  "heroLayout": "theme",
+  "heroLabelText": "",
+  "heroLabelSize": "auto",
+  "heroTitleFont": "default",
+  "heroTextColor": "#ffffff",
+  "heroPosition": "auto",
+  "heroAlignment": "auto",
+  "heroBlockPosition": "auto",
+  "heroWidth": "86",
+  "heroSpacing": "",
+  "heroTitleLeading": "",
+  "heroTitleTracking": "",
+  "heroOrder": "classic",
+  "preset": "xv",
+  "themeVisual": "dark_romance",
+  "fontPreset": "default",
+  "motionPreset": "cinematic",
+  "motionIntensity": "med",
+  "title": "",
+  "subtitle": "",
+  "buttonText": "Descubrir invitación",
+  "heroOffset": "0",
+  "buttonStyle": "pill",
+  "overlayColor": "#16130f",
+  "overlayOpacity": "0",
+  "colorPalette": "custom",
+  "primaryColor": "#cb7c80",
+  "textColor": "#fcf8f0",
+  "headingColor": "#efe3d1",
+  "mutedColor": "#b5aca5",
+  "bgBodyColor": "#6f171d",
+  "bgContentColor": "#40302b",
+  "contentBgOpacity": "0.65",
+  "contentBlur": "none",
+  "buttonOpacity": "0.9",
+  "eventDate": "2027-01-02T16:30",
+  "countdownLabel": "Falta para mi gran noche",
+  "countdownStyle": "super_minimal",
+  "dateCardStyle": "auto",
+  "heartStyle": "minimal",
+  "locationsBgColor": "#40302b",
+  "locationsBgOpacity": "88",
+  "ceremonyText": "Ceremonia religiosa · Parroquia San José",
+  "ceremonyUrl": "https://maps.app.goo.gl/5mJ495xs1iDZJ86H6",
+  "ceremonyCoords": "20.085309, -104.0237796",
+  "receptionText": "Recepción · Salón La Lomita ",
+  "receptionUrl": "https://maps.app.goo.gl/xdskmpbz2PXwaAmv5",
+  "receptionCoords": "20.0830973, -104.0227694",
+  "videoLabel": "",
+  "videoText": "",
+  "videoUrl": "",
+  "whatsappNumber": "",
+  "whatsappMessage": "Hola, quiero confirmar mi asistencia a tus XV años.",
+  "mainMessage": "Hay momentos que se sueñan durante años. Gracias por vivir este conmigo.",
+  "orderLocations": "1",
+  "orderConfirm": "3",
+  "orderCountdown": "4",
+  "orderGallery": "5",
+  "orderBannerExtra": "6",
+  "orderBannerExtra2": "7",
+  "orderMessage": "8",
+  "orderVideo": "9",
+  "galleryStyle": "editorial",
+  "galleryLabel": "",
+  "galleryTitle": "",
+  "galleryFocusY": "50",
+  "galleryOffsets": "[50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50]",
+  "titleSize": "auto",
+  "subtitleSize": "auto",
+  "buttonTextSize": "auto",
+  "countdownLabelSize": "auto",
+  "dateTextSize": "auto",
+  "countdownNumbersSize": "auto",
+  "locationsHeadingSize": "auto",
+  "ceremonyTextSize": "auto",
+  "receptionTextSize": "auto",
+  "rsvpHeadingSize": "auto",
+  "rsvpCopySize": "auto",
+  "rsvpButtonSize": "auto",
+  "bgFit": "cover",
+  "bgFocusX": "50",
+  "bgFocusY": "50",
+  "bgOverlayOpacity": "0.24",
+  "mainMessageSize": "auto",
+  "videoLabelSize": "auto",
+  "videoTextSize": "auto",
+  "galleryLabelSize": "auto",
+  "galleryTitleSize": "auto",
+  "showHeroLabel": false,
+  "showHeroButton": false,
+  "showHeroScroll": false,
+  "showCeremony": true,
+  "showReception": true,
+  "continuityStyle": "editorial",
+  "familyLabel": "Con el cariño de",
+  "familyHeading": "Quienes nos acompañan desde el corazón",
+  "parentsLabel": "Papás",
+  "parentsText": "",
+  "godparentsLabel": "Padrinos",
+  "godparentsText": "",
+  "familyTextSize": "auto",
+  "orderFamily": "2",
+  "closingSignature": "",
+  "closingSignatureFont": "script_greatvibes",
+  "showFamily": true,
+  "showClosingSignature": true,
+  "showTransfer": false,
+  "transferNumber": "",
+  "orderTransfer": "10",
+  "galleryFrames": [
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    },
+    {
+      "x": 50,
+      "y": 50,
+      "fit": "cover"
+    }
+  ],
+  "transferLabel": "",
+  "transferText": "",
+  "bannerMode": "horizontal",
+  "bannerExtraMode": "horizontal",
+  "bannerExtra2Mode": "horizontal",
+  "showHeroNav": false,
+  "heroNavStyle": "glass_pills",
+  "mapDisplayMode": "toggle",
+  "heroButtonModel": "original",
+  "heroButtonSize": "medium",
+  "heroButtonShape": "auto",
+  "heroButtonIcon": "auto",
+  "heroButtonColor": "#a88a58",
+  "heroButtonUsePalette": false,
+  "shareTitle": "",
+  "shareDescription": "",
+  "sharePublicUrl": "",
+  "heroNavSize": "auto",
+  "musicPlacement": "classic",
+  "musicTitle": "",
+  "musicArtist": "",
+  "musicSectionLabel": "",
+  "orderMusic": "6",
+  "auraStaticTexts": "{}",
+  "auraHeroPhotoX": "50",
+  "auraHeroPhotoY": "0",
+  "auraHeroCurveY": "90",
+  "blDateKicker": "CUENTA REGRESIVA",
+  "blDateTitle": "Nuestra fecha",
+  "blDateFooter": "UN MOMENTO PARA RECORDAR",
+  "blCeremonyAddress": "",
+  "blReceptionAddress": "",
+  "blDayFont": "manrope",
+  "blDaySize": "",
+  "blDayWeight": "400",
+  "blDayTracking": "",
+  "blDayColorMode": "theme",
+  "blDayColor": "#54493f",
+  "__auraSharePreviewReady5618": true,
+  "schemaVersion": 5.621,
+  "studioVersion": "5.6.21",
+  "weddingCollection": "10-estilos-diferenciados"
+}
